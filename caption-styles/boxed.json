@@ -1,0 +1,9 @@
+{
+  "id": "boxed",
+  "label": "Boxed",
+  "pro": true,
+  "size": 40,
+  "box": "C7000000",
+  "boxPad": 10,
+  "version": 1
+}

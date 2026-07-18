@@ -1,0 +1,13 @@
+{
+  "id": "marker",
+  "label": "Marker",
+  "pro": true,
+  "fontLatin": "Poppins",
+  "fontArabic": "Tajawal",
+  "size": 44,
+  "text": "FF06110E",
+  "highlight": "FFFFFFFF",
+  "box": "FF22DFC4",
+  "boxPad": 10,
+  "version": 1
+}

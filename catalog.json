@@ -2,25 +2,228 @@
   "schema": 1,
   "styles": [
     {
+      "id": "boxed",
+      "label": "Boxed",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/boxed.json",
+      "fonts": [],
+      "spec": {
+        "id": "boxed",
+        "label": "Boxed",
+        "pro": true,
+        "size": 40,
+        "box": "C7000000",
+        "boxPad": 10,
+        "version": 1
+      }
+    },
+    {
+      "id": "outline",
+      "label": "Outline",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/outline.json",
+      "fonts": [],
+      "spec": {
+        "id": "outline",
+        "label": "Outline",
+        "pro": true,
+        "stroke": "FF000000",
+        "strokeW": 4,
+        "version": 1
+      }
+    },
+    {
+      "id": "neon",
+      "label": "Neon",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/neon.json",
+      "fonts": [],
+      "spec": {
+        "id": "neon",
+        "label": "Neon",
+        "pro": true,
+        "text": "FFF2FFFB",
+        "stroke": "FF22DFC4",
+        "strokeW": 4,
+        "glow": 5,
+        "version": 1
+      }
+    },
+    {
+      "id": "boxRed",
+      "label": "Red Box",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/boxRed.json",
+      "fonts": [],
+      "spec": {
+        "id": "boxRed",
+        "label": "Red Box",
+        "pro": true,
+        "fontLatin": "Poppins",
+        "fontArabic": "Tajawal",
+        "box": "FFE11E2A",
+        "boxPad": 10,
+        "upper": true,
+        "highlight": "FFFFE100",
+        "version": 1
+      }
+    },
+    {
+      "id": "glowPurple",
+      "label": "Purple Glow",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/glowPurple.json",
+      "fonts": [],
+      "spec": {
+        "id": "glowPurple",
+        "label": "Purple Glow",
+        "pro": true,
+        "fontLatin": "Poppins",
+        "fontArabic": "Tajawal",
+        "text": "FFF6EFFF",
+        "highlight": "FFD0B3FF",
+        "stroke": "FF8B5CF6",
+        "strokeW": 4,
+        "glow": 6,
+        "version": 1
+      }
+    },
+    {
+      "id": "neonPink",
+      "label": "Pink Neon",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/neonPink.json",
+      "fonts": [],
+      "spec": {
+        "id": "neonPink",
+        "label": "Pink Neon",
+        "pro": true,
+        "text": "FFFFF0F7",
+        "highlight": "FFFF4FA3",
+        "stroke": "FFFF2D8F",
+        "strokeW": 4,
+        "glow": 5,
+        "version": 1
+      }
+    },
+    {
+      "id": "elegant",
+      "label": "Elegant",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/elegant.json",
+      "fonts": [],
+      "spec": {
+        "id": "elegant",
+        "label": "Elegant",
+        "pro": true,
+        "fontLatin": "Amiri",
+        "fontArabic": "Amiri",
+        "size": 48,
+        "shadowDepth": 2.5,
+        "karaoke": false,
+        "version": 1
+      }
+    },
+    {
+      "id": "impact",
+      "label": "Impact",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/impact.json",
+      "fonts": [],
+      "spec": {
+        "id": "impact",
+        "label": "Impact",
+        "pro": true,
+        "fontLatin": "Anton",
+        "fontArabic": "Almarai",
+        "size": 52,
+        "stroke": "FF000000",
+        "strokeW": 5,
+        "upper": true,
+        "highlight": "FFFFE100",
+        "version": 1
+      }
+    },
+    {
+      "id": "marker",
+      "label": "Marker",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/marker.json",
+      "fonts": [],
+      "spec": {
+        "id": "marker",
+        "label": "Marker",
+        "pro": true,
+        "fontLatin": "Poppins",
+        "fontArabic": "Tajawal",
+        "size": 44,
+        "text": "FF06110E",
+        "highlight": "FFFFFFFF",
+        "box": "FF22DFC4",
+        "boxPad": 10,
+        "version": 1
+      }
+    },
+    {
       "id": "candy",
       "label": "Candy",
       "version": 1,
       "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/candy.json",
-      "fonts": []
+      "fonts": [],
+      "spec": {
+        "id": "candy",
+        "label": "Candy",
+        "pro": true,
+        "size": 48,
+        "text": "FFFFFFFF",
+        "highlight": "FFFF5FA2",
+        "stroke": "FF7A1B4B",
+        "strokeW": 4,
+        "glow": 2.5,
+        "version": 1
+      }
     },
     {
       "id": "frost",
       "label": "Frost",
       "version": 1,
       "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/frost.json",
-      "fonts": []
+      "fonts": [],
+      "spec": {
+        "id": "frost",
+        "label": "Frost",
+        "pro": true,
+        "size": 46,
+        "text": "FFEAF7FF",
+        "highlight": "FF7FD8FF",
+        "stroke": "FF0E2A3C",
+        "strokeW": 2.5,
+        "shadowDepth": 1.5,
+        "glow": 3.5,
+        "version": 1
+      }
     },
     {
       "id": "lava",
       "label": "Lava",
       "version": 1,
       "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/lava.json",
-      "fonts": []
+      "fonts": [],
+      "spec": {
+        "id": "lava",
+        "label": "Lava",
+        "pro": true,
+        "fontLatin": "Bangers",
+        "fontArabic": "Almarai",
+        "size": 52,
+        "text": "FFFFD98A",
+        "highlight": "FFFF4D2E",
+        "stroke": "FF3A0A00",
+        "strokeW": 5,
+        "shadowDepth": 2,
+        "glow": 2,
+        "version": 1
+      }
     }
   ],
   "templates": [

@@ -1,0 +1,12 @@
+{
+  "id": "boxRed",
+  "label": "Red Box",
+  "pro": true,
+  "fontLatin": "Poppins",
+  "fontArabic": "Tajawal",
+  "box": "FFE11E2A",
+  "boxPad": 10,
+  "upper": true,
+  "highlight": "FFFFE100",
+  "version": 1
+}

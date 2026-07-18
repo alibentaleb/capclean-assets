@@ -2,17 +2,11 @@
   "id": "candy",
   "label": "Candy",
   "pro": true,
-  "fontLatin": "Sora",
-  "fontArabic": "Noto Sans Arabic",
   "size": 48,
   "text": "FFFFFFFF",
   "highlight": "FFFF5FA2",
   "stroke": "FF7A1B4B",
   "strokeW": 4,
-  "shadowDepth": 0,
   "glow": 2.5,
-  "boxPad": 8,
-  "upper": false,
-  "karaoke": true,
   "version": 1
 }

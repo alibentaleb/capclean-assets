@@ -1,0 +1,11 @@
+{
+  "id": "neonPink",
+  "label": "Pink Neon",
+  "pro": true,
+  "text": "FFFFF0F7",
+  "highlight": "FFFF4FA3",
+  "stroke": "FFFF2D8F",
+  "strokeW": 4,
+  "glow": 5,
+  "version": 1
+}

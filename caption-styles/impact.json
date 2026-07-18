@@ -1,0 +1,13 @@
+{
+  "id": "impact",
+  "label": "Impact",
+  "pro": true,
+  "fontLatin": "Anton",
+  "fontArabic": "Almarai",
+  "size": 52,
+  "stroke": "FF000000",
+  "strokeW": 5,
+  "upper": true,
+  "highlight": "FFFFE100",
+  "version": 1
+}

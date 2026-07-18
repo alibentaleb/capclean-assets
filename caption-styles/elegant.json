@@ -1,0 +1,11 @@
+{
+  "id": "elegant",
+  "label": "Elegant",
+  "pro": true,
+  "fontLatin": "Amiri",
+  "fontArabic": "Amiri",
+  "size": 48,
+  "shadowDepth": 2.5,
+  "karaoke": false,
+  "version": 1
+}

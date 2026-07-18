@@ -1,0 +1,13 @@
+{
+  "id": "glowPurple",
+  "label": "Purple Glow",
+  "pro": true,
+  "fontLatin": "Poppins",
+  "fontArabic": "Tajawal",
+  "text": "FFF6EFFF",
+  "highlight": "FFD0B3FF",
+  "stroke": "FF8B5CF6",
+  "strokeW": 4,
+  "glow": 6,
+  "version": 1
+}
