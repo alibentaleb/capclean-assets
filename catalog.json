@@ -1,0 +1,41 @@
+﻿{
+  "schema": 1,
+  "styles": [
+    {
+      "id": "candy",
+      "label": "Candy",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/candy.json",
+      "fonts": []
+    },
+    {
+      "id": "frost",
+      "label": "Frost",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/frost.json",
+      "fonts": []
+    },
+    {
+      "id": "lava",
+      "label": "Lava",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/lava.json",
+      "fonts": []
+    }
+  ],
+  "templates": [
+    {
+      "id": "aquaNight",
+      "label": "Aqua Night",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/templates/aquaNight.json"
+    },
+    {
+      "id": "sunsetReel",
+      "label": "Sunset Reel",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/templates/sunsetReel.json"
+    }
+  ],
+  "sfx": []
+}

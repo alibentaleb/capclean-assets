@@ -1,0 +1,18 @@
+﻿{
+  "id": "lava",
+  "label": "Lava",
+  "pro": true,
+  "fontLatin": "Bangers",
+  "fontArabic": "Almarai",
+  "size": 52,
+  "text": "FFFFD98A",
+  "highlight": "FFFF4D2E",
+  "stroke": "FF3A0A00",
+  "strokeW": 5,
+  "shadowDepth": 2,
+  "glow": 2,
+  "boxPad": 8,
+  "upper": true,
+  "karaoke": true,
+  "version": 1
+}

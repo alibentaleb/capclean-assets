@@ -1,0 +1,14 @@
+﻿{
+  "id": "sunsetReel",
+  "label": "Sunset Reel",
+  "category": "More",
+  "styleId": "boldPop",
+  "anim": "wordPop",
+  "look": "sunset",
+  "frame": "9:16",
+  "glowBoost": 1.0,
+  "sizeScale": 1.05,
+  "position": "bottom",
+  "animSpeed": 1.1,
+  "pro": true
+}

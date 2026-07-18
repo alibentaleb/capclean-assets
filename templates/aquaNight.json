@@ -1,0 +1,14 @@
+﻿{
+  "id": "aquaNight",
+  "label": "Aqua Night",
+  "category": "More",
+  "styleId": "neon",
+  "anim": "rise",
+  "look": "teal",
+  "frame": "9:16",
+  "glowBoost": 1.4,
+  "sizeScale": 1.0,
+  "position": "bottom",
+  "animSpeed": 1.0,
+  "pro": true
+}

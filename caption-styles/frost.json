@@ -1,0 +1,18 @@
+﻿{
+  "id": "frost",
+  "label": "Frost",
+  "pro": true,
+  "fontLatin": "Sora",
+  "fontArabic": "Noto Sans Arabic",
+  "size": 46,
+  "text": "FFEAF7FF",
+  "highlight": "FF7FD8FF",
+  "stroke": "FF0E2A3C",
+  "strokeW": 2.5,
+  "shadowDepth": 1.5,
+  "glow": 3.5,
+  "boxPad": 8,
+  "upper": false,
+  "karaoke": true,
+  "version": 1
+}
