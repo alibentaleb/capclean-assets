@@ -1,0 +1,13 @@
+{
+  "id": "royal",
+  "label": "Royal",
+  "pro": true,
+  "fontLatin": "Amiri",
+  "fontArabic": "Amiri",
+  "size": 48,
+  "text": "FFFFD966",
+  "highlight": "FFFFFFFF",
+  "box": "C7000000",
+  "boxPad": 12,
+  "version": 1
+}

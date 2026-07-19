@@ -1,0 +1,11 @@
+{
+  "id": "ocean",
+  "label": "Ocean",
+  "pro": true,
+  "fontLatin": "Poppins",
+  "fontArabic": "Tajawal",
+  "box": "E0143C5C",
+  "boxPad": 10,
+  "highlight": "FF22D3EE",
+  "version": 1
+}

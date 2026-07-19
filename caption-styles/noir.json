@@ -1,0 +1,11 @@
+{
+  "id": "noir",
+  "label": "Noir",
+  "pro": true,
+  "fontLatin": "Anton",
+  "fontArabic": "Almarai",
+  "size": 50,
+  "upper": true,
+  "shadowDepth": 5,
+  "version": 1
+}

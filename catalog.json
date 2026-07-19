@@ -224,6 +224,121 @@
         "glow": 2,
         "version": 1
       }
+    },
+    {
+      "id": "sunsetGlow",
+      "label": "Sunset",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/sunsetGlow.json",
+      "fonts": [],
+      "spec": {
+        "id": "sunsetGlow",
+        "label": "Sunset",
+        "pro": true,
+        "size": 48,
+        "text": "FFFFF3E6",
+        "highlight": "FFFF9F1C",
+        "stroke": "FFFF5E3A",
+        "strokeW": 4,
+        "glow": 5,
+        "version": 1
+      }
+    },
+    {
+      "id": "ocean",
+      "label": "Ocean",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/ocean.json",
+      "fonts": [],
+      "spec": {
+        "id": "ocean",
+        "label": "Ocean",
+        "pro": true,
+        "fontLatin": "Poppins",
+        "fontArabic": "Tajawal",
+        "box": "E0143C5C",
+        "boxPad": 10,
+        "highlight": "FF22D3EE",
+        "version": 1
+      }
+    },
+    {
+      "id": "royal",
+      "label": "Royal",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/royal.json",
+      "fonts": [],
+      "spec": {
+        "id": "royal",
+        "label": "Royal",
+        "pro": true,
+        "fontLatin": "Amiri",
+        "fontArabic": "Amiri",
+        "size": 48,
+        "text": "FFFFD966",
+        "highlight": "FFFFFFFF",
+        "box": "C7000000",
+        "boxPad": 12,
+        "version": 1
+      }
+    },
+    {
+      "id": "blossom",
+      "label": "Blossom",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/blossom.json",
+      "fonts": [],
+      "spec": {
+        "id": "blossom",
+        "label": "Blossom",
+        "pro": true,
+        "size": 46,
+        "text": "FFFFDFEE",
+        "highlight": "FFFF8AC2",
+        "stroke": "FFB8447E",
+        "strokeW": 3,
+        "glow": 4,
+        "version": 1
+      }
+    },
+    {
+      "id": "noir",
+      "label": "Noir",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/noir.json",
+      "fonts": [],
+      "spec": {
+        "id": "noir",
+        "label": "Noir",
+        "pro": true,
+        "fontLatin": "Anton",
+        "fontArabic": "Almarai",
+        "size": 50,
+        "upper": true,
+        "shadowDepth": 5,
+        "version": 1
+      }
+    },
+    {
+      "id": "graffiti",
+      "label": "Graffiti",
+      "version": 1,
+      "url": "https://alibentaleb.github.io/capclean-assets/caption-styles/graffiti.json",
+      "fonts": [],
+      "spec": {
+        "id": "graffiti",
+        "label": "Graffiti",
+        "pro": true,
+        "fontLatin": "Bangers",
+        "fontArabic": "Almarai",
+        "size": 52,
+        "text": "FFCCFF66",
+        "stroke": "FF5B2A86",
+        "strokeW": 5,
+        "glow": 2,
+        "upper": true,
+        "version": 1
+      }
     }
   ],
   "templates": [

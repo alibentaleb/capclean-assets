@@ -1,0 +1,14 @@
+{
+  "id": "graffiti",
+  "label": "Graffiti",
+  "pro": true,
+  "fontLatin": "Bangers",
+  "fontArabic": "Almarai",
+  "size": 52,
+  "text": "FFCCFF66",
+  "stroke": "FF5B2A86",
+  "strokeW": 5,
+  "glow": 2,
+  "upper": true,
+  "version": 1
+}

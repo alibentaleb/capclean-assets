@@ -1,0 +1,12 @@
+{
+  "id": "sunsetGlow",
+  "label": "Sunset",
+  "pro": true,
+  "size": 48,
+  "text": "FFFFF3E6",
+  "highlight": "FFFF9F1C",
+  "stroke": "FFFF5E3A",
+  "strokeW": 4,
+  "glow": 5,
+  "version": 1
+}
